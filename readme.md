@@ -1,0 +1,1 @@
+The 50/200 crossover returned less than buy-and-hold on all five banks, and trading costs explained little of the difference.
